@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Mind — a sua segunda mente</title>
+    <meta
+      name="description"
+      content="Mind: a escrita é o remédio da memória; nenhum pensamento passa duas vezes. Notas, tarefas e planos, grátis para Windows, iPhone e Android."
+    />
+    <meta name="theme-color" content="#ebebea" />
+    <meta property="og:title" content="Mind" />
+    <meta property="og:description" content="A escrita é o remédio da memória. Nenhum pensamento passa duas vezes." />
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAACVBMVEUUFBTt7esgICD0aPIwAAAAdElEQVR42r2RgQ0FMQhCZQPe/sv+oN61f4EzqYkEKLVV35VAXHNGgc8coF4EMIZaQETiQdewHCDoKsJOHxEeVxTnAEkgYYW9kvCboDFtOX39uLZOJelEdbqfaMrpOowJ6n2NTt078Otx0e6t2cX/Gj/8svoBqMgINkXv7fEAAAAASUVORK5CYII=" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script>
+      // O site anima sempre, mesmo com as animações do sistema desligadas (escolha do autor).
+      document.documentElement.classList.add('motion');
+    </script>
+  </head>
+  <body>
+    <div class="page">
+      <div class="hands" id="hands" aria-hidden="true">
+        <canvas class="hand hand--l"></canvas>
+        <canvas class="hand hand--r"></canvas>
+      </div>
+
+      <header class="nav enter enter--fade" style="--in: 60ms">
+        <a class="logo" href="./" aria-label="Mind, início"><!--LOGO--><svg class="logo__px" viewBox="0 0 40 30" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path class="logo__ink" d="M15 0.5h10m-15 1h19m-22 1h24m-26 1h28m-29 1h31m-32 1h33m-34 1h35m-36 1h36m-36 1h37m-37 1h38m-39 1h39m-39 1h39m-39 1h39m-38 1h39m-39 1h38m-37 1h37m-36 1h36m-30 1h29m-30 1h29m-29 1h29m-29 1h31m-30 1h30m-27 1h27m-16 1h16m-16 1h16m-16 1h4m1 0h10m-15 1h4m4 0h3m-11 1h4m-4 1h4"/><path class="logo__body" d="M15 1.5h5m1 0h4m-15 1h4m1 0h5m1 0h8m-22 1h7m1 0h5m1 0h3m1 0h6m-26 1h9m1 0h4m1 0h5m2 0h6m-29 1h15m1 0h7m1 0h4m1 0h1m-31 1h3m2 0h7m1 0h3m1 0h7m2 0h3m1 0h3m-34 1h3m1 0h2m3 0h3m1 0h4m1 0h8m1 0h3m1 0h1m1 0h1m-34 1h8m4 0h4m1 0h10m1 0h3m1 0h3m-35 1h16m1 0h11m2 0h1m2 0h1m1 0h1m-37 1h5m1 0h11m1 0h8m1 0h9m-36 1h2m3 0h2m2 0h5m1 0h2m1 0h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m-37 1h9m5 0h2m1 0h6m2 0h3m7 0h2m-36 1h19m3 0h2m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m-36 1h16m3 0h8m1 0h3m1 0h1m1 0h1m-34 1h5m1 0h3m7 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m-23 1h14m5 0h1m1 0h1m1 0h1m-26 1h3m1 0h1m1 0h1m1 0h1m1 0h1m5 0h1m1 0h1m1 0h1m1 0h1m-25 1h8m5 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m-26 1h1m7 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m-23 1h6m1 0h3m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m-24 1h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m7 0h5m-10 1h1m1 0h3m1 0h3m-11 1h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m-14 1h1m1 0h1m1 0h3m1 0h6m-13 1h1m5 0h3m-10 1h1"/></svg><!--/LOGO--></a>
+        <nav class="links" aria-label="Links">
+          <a class="links__wide" href="https://github.com/oForas/mind/releases" target="_blank" rel="noopener">Novidades</a>
+          <a class="links__wide" href="https://oforas.github.io/mind/app/">Celular</a>
+          <a href="https://instagram.com/z.foras" target="_blank" rel="noopener">Instagram</a>
+        </nav>
+      </header>
+
+      <main class="hero">
+        <div class="copy">
+          <h1 class="title"><span class="sr-only">Mind</span><!--TITLE--><svg class="title__px" viewBox="0 0 41 9" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect x="0" y="0" width="1" height="1" style="--d:0ms"/><rect x="1" y="0" width="1" height="1" style="--d:446ms"/><rect x="8" y="0" width="1" height="1" style="--d:170ms"/><rect x="9" y="0" width="1" height="1" style="--d:136ms"/><rect x="0" y="1" width="1" height="1" style="--d:350ms"/><rect x="1" y="1" width="1" height="1" style="--d:260ms"/><rect x="2" y="1" width="1" height="1" style="--d:166ms"/><rect x="7" y="1" width="1" height="1" style="--d:388ms"/><rect x="8" y="1" width="1" height="1" style="--d:394ms"/><rect x="9" y="1" width="1" height="1" style="--d:296ms"/><rect x="0" y="2" width="1" height="1" style="--d:329ms"/><rect x="1" y="2" width="1" height="1" style="--d:309ms"/><rect x="2" y="2" width="1" height="1" style="--d:400ms"/><rect x="3" y="2" width="1" height="1" style="--d:128ms"/><rect x="6" y="2" width="1" height="1" style="--d:203ms"/><rect x="7" y="2" width="1" height="1" style="--d:367ms"/><rect x="8" y="2" width="1" height="1" style="--d:366ms"/><rect x="9" y="2" width="1" height="1" style="--d:61ms"/><rect x="0" y="3" width="1" height="1" style="--d:328ms"/><rect x="1" y="3" width="1" height="1" style="--d:228ms"/><rect x="3" y="3" width="1" height="1" style="--d:454ms"/><rect x="4" y="3" width="1" height="1" style="--d:403ms"/><rect x="5" y="3" width="1" height="1" style="--d:78ms"/><rect x="6" y="3" width="1" height="1" style="--d:270ms"/><rect x="8" y="3" width="1" height="1" style="--d:474ms"/><rect x="9" y="3" width="1" height="1" style="--d:366ms"/><rect x="0" y="4" width="1" height="1" style="--d:309ms"/><rect x="1" y="4" width="1" height="1" style="--d:281ms"/><rect x="4" y="4" width="1" height="1" style="--d:453ms"/><rect x="5" y="4" width="1" height="1" style="--d:456ms"/><rect x="8" y="4" width="1" height="1" style="--d:210ms"/><rect x="9" y="4" width="1" height="1" style="--d:196ms"/><rect x="0" y="5" width="1" height="1" style="--d:402ms"/><rect x="1" y="5" width="1" height="1" style="--d:163ms"/><rect x="8" y="5" width="1" height="1" style="--d:104ms"/><rect x="9" y="5" width="1" height="1" style="--d:178ms"/><rect x="0" y="6" width="1" height="1" style="--d:206ms"/><rect x="1" y="6" width="1" height="1" style="--d:145ms"/><rect x="8" y="6" width="1" height="1" style="--d:481ms"/><rect x="9" y="6" width="1" height="1" style="--d:303ms"/><rect x="0" y="7" width="1" height="1" style="--d:350ms"/><rect x="1" y="7" width="1" height="1" style="--d:425ms"/><rect x="8" y="7" width="1" height="1" style="--d:59ms"/><rect x="9" y="7" width="1" height="1" style="--d:166ms"/><rect x="0" y="8" width="1" height="1" style="--d:269ms"/><rect x="1" y="8" width="1" height="1" style="--d:248ms"/><rect x="8" y="8" width="1" height="1" style="--d:234ms"/><rect x="9" y="8" width="1" height="1" style="--d:128ms"/><rect x="12" y="0" width="1" height="1" style="--d:483ms"/><rect x="13" y="0" width="1" height="1" style="--d:77ms"/><rect x="14" y="0" width="1" height="1" style="--d:230ms"/><rect x="15" y="0" width="1" height="1" style="--d:224ms"/><rect x="16" y="0" width="1" height="1" style="--d:381ms"/><rect x="17" y="0" width="1" height="1" style="--d:510ms"/><rect x="12" y="1" width="1" height="1" style="--d:294ms"/><rect x="13" y="1" width="1" height="1" style="--d:130ms"/><rect x="14" y="1" width="1" height="1" style="--d:249ms"/><rect x="15" y="1" width="1" height="1" style="--d:195ms"/><rect x="16" y="1" width="1" height="1" style="--d:237ms"/><rect x="17" y="1" width="1" height="1" style="--d:270ms"/><rect x="14" y="2" width="1" height="1" style="--d:214ms"/><rect x="15" y="2" width="1" height="1" style="--d:314ms"/><rect x="14" y="3" width="1" height="1" style="--d:349ms"/><rect x="15" y="3" width="1" height="1" style="--d:170ms"/><rect x="14" y="4" width="1" height="1" style="--d:490ms"/><rect x="15" y="4" width="1" height="1" style="--d:278ms"/><rect x="14" y="5" width="1" height="1" style="--d:469ms"/><rect x="15" y="5" width="1" height="1" style="--d:363ms"/><rect x="14" y="6" width="1" height="1" style="--d:359ms"/><rect x="15" y="6" width="1" height="1" style="--d:306ms"/><rect x="12" y="7" width="1" height="1" style="--d:289ms"/><rect x="13" y="7" width="1" height="1" style="--d:381ms"/><rect x="14" y="7" width="1" height="1" style="--d:506ms"/><rect x="15" y="7" width="1" height="1" style="--d:249ms"/><rect x="16" y="7" width="1" height="1" style="--d:402ms"/><rect x="17" y="7" width="1" height="1" style="--d:187ms"/><rect x="12" y="8" width="1" height="1" style="--d:329ms"/><rect x="13" y="8" width="1" height="1" style="--d:219ms"/><rect x="14" y="8" width="1" height="1" style="--d:213ms"/><rect x="15" y="8" width="1" height="1" style="--d:246ms"/><rect x="16" y="8" width="1" height="1" style="--d:444ms"/><rect x="17" y="8" width="1" height="1" style="--d:488ms"/><rect x="20" y="0" width="1" height="1" style="--d:131ms"/><rect x="21" y="0" width="1" height="1" style="--d:475ms"/><rect x="28" y="0" width="1" height="1" style="--d:147ms"/><rect x="29" y="0" width="1" height="1" style="--d:308ms"/><rect x="20" y="1" width="1" height="1" style="--d:152ms"/><rect x="21" y="1" width="1" height="1" style="--d:119ms"/><rect x="22" y="1" width="1" height="1" style="--d:564ms"/><rect x="28" y="1" width="1" height="1" style="--d:215ms"/><rect x="29" y="1" width="1" height="1" style="--d:417ms"/><rect x="20" y="2" width="1" height="1" style="--d:147ms"/><rect x="21" y="2" width="1" height="1" style="--d:301ms"/><rect x="22" y="2" width="1" height="1" style="--d:370ms"/><rect x="23" y="2" width="1" height="1" style="--d:156ms"/><rect x="28" y="2" width="1" height="1" style="--d:552ms"/><rect x="29" y="2" width="1" height="1" style="--d:538ms"/><rect x="20" y="3" width="1" height="1" style="--d:506ms"/><rect x="21" y="3" width="1" height="1" style="--d:507ms"/><rect x="23" y="3" width="1" height="1" style="--d:525ms"/><rect x="24" y="3" width="1" height="1" style="--d:459ms"/><rect x="28" y="3" width="1" height="1" style="--d:241ms"/><rect x="29" y="3" width="1" height="1" style="--d:118ms"/><rect x="20" y="4" width="1" height="1" style="--d:197ms"/><rect x="21" y="4" width="1" height="1" style="--d:118ms"/><rect x="24" y="4" width="1" height="1" style="--d:94ms"/><rect x="25" y="4" width="1" height="1" style="--d:394ms"/><rect x="28" y="4" width="1" height="1" style="--d:220ms"/><rect x="29" y="4" width="1" height="1" style="--d:469ms"/><rect x="20" y="5" width="1" height="1" style="--d:313ms"/><rect x="21" y="5" width="1" height="1" style="--d:412ms"/><rect x="25" y="5" width="1" height="1" style="--d:212ms"/><rect x="26" y="5" width="1" height="1" style="--d:525ms"/><rect x="28" y="5" width="1" height="1" style="--d:222ms"/><rect x="29" y="5" width="1" height="1" style="--d:293ms"/><rect x="20" y="6" width="1" height="1" style="--d:507ms"/><rect x="21" y="6" width="1" height="1" style="--d:139ms"/><rect x="26" y="6" width="1" height="1" style="--d:336ms"/><rect x="27" y="6" width="1" height="1" style="--d:107ms"/><rect x="28" y="6" width="1" height="1" style="--d:548ms"/><rect x="29" y="6" width="1" height="1" style="--d:419ms"/><rect x="20" y="7" width="1" height="1" style="--d:521ms"/><rect x="21" y="7" width="1" height="1" style="--d:92ms"/><rect x="27" y="7" width="1" height="1" style="--d:537ms"/><rect x="28" y="7" width="1" height="1" style="--d:200ms"/><rect x="29" y="7" width="1" height="1" style="--d:578ms"/><rect x="20" y="8" width="1" height="1" style="--d:349ms"/><rect x="21" y="8" width="1" height="1" style="--d:408ms"/><rect x="28" y="8" width="1" height="1" style="--d:237ms"/><rect x="29" y="8" width="1" height="1" style="--d:220ms"/><rect x="32" y="0" width="1" height="1" style="--d:225ms"/><rect x="33" y="0" width="1" height="1" style="--d:400ms"/><rect x="34" y="0" width="1" height="1" style="--d:158ms"/><rect x="35" y="0" width="1" height="1" style="--d:506ms"/><rect x="36" y="0" width="1" height="1" style="--d:477ms"/><rect x="37" y="0" width="1" height="1" style="--d:487ms"/><rect x="38" y="0" width="1" height="1" style="--d:387ms"/><rect x="32" y="1" width="1" height="1" style="--d:141ms"/><rect x="33" y="1" width="1" height="1" style="--d:182ms"/><rect x="34" y="1" width="1" height="1" style="--d:574ms"/><rect x="35" y="1" width="1" height="1" style="--d:199ms"/><rect x="36" y="1" width="1" height="1" style="--d:471ms"/><rect x="37" y="1" width="1" height="1" style="--d:573ms"/><rect x="38" y="1" width="1" height="1" style="--d:166ms"/><rect x="39" y="1" width="1" height="1" style="--d:576ms"/><rect x="32" y="2" width="1" height="1" style="--d:538ms"/><rect x="33" y="2" width="1" height="1" style="--d:605ms"/><rect x="38" y="2" width="1" height="1" style="--d:606ms"/><rect x="39" y="2" width="1" height="1" style="--d:519ms"/><rect x="40" y="2" width="1" height="1" style="--d:358ms"/><rect x="32" y="3" width="1" height="1" style="--d:244ms"/><rect x="33" y="3" width="1" height="1" style="--d:478ms"/><rect x="39" y="3" width="1" height="1" style="--d:576ms"/><rect x="40" y="3" width="1" height="1" style="--d:347ms"/><rect x="32" y="4" width="1" height="1" style="--d:238ms"/><rect x="33" y="4" width="1" height="1" style="--d:323ms"/><rect x="39" y="4" width="1" height="1" style="--d:578ms"/><rect x="40" y="4" width="1" height="1" style="--d:424ms"/><rect x="32" y="5" width="1" height="1" style="--d:294ms"/><rect x="33" y="5" width="1" height="1" style="--d:427ms"/><rect x="39" y="5" width="1" height="1" style="--d:505ms"/><rect x="40" y="5" width="1" height="1" style="--d:317ms"/><rect x="32" y="6" width="1" height="1" style="--d:473ms"/><rect x="33" y="6" width="1" height="1" style="--d:332ms"/><rect x="38" y="6" width="1" height="1" style="--d:244ms"/><rect x="39" y="6" width="1" height="1" style="--d:302ms"/><rect x="40" y="6" width="1" height="1" style="--d:629ms"/><rect x="32" y="7" width="1" height="1" style="--d:602ms"/><rect x="33" y="7" width="1" height="1" style="--d:432ms"/><rect x="34" y="7" width="1" height="1" style="--d:551ms"/><rect x="35" y="7" width="1" height="1" style="--d:577ms"/><rect x="36" y="7" width="1" height="1" style="--d:236ms"/><rect x="37" y="7" width="1" height="1" style="--d:454ms"/><rect x="38" y="7" width="1" height="1" style="--d:213ms"/><rect x="39" y="7" width="1" height="1" style="--d:391ms"/><rect x="32" y="8" width="1" height="1" style="--d:392ms"/><rect x="33" y="8" width="1" height="1" style="--d:499ms"/><rect x="34" y="8" width="1" height="1" style="--d:587ms"/><rect x="35" y="8" width="1" height="1" style="--d:368ms"/><rect x="36" y="8" width="1" height="1" style="--d:230ms"/><rect x="37" y="8" width="1" height="1" style="--d:359ms"/><rect x="38" y="8" width="1" height="1" style="--d:228ms"/></svg><!--/TITLE--></h1>
+
+          <div class="lower">
+            <p class="sub enter" style="--in: 520ms">
+              <span>A escrita é o remédio da memória.</span>
+              <span>Nenhum pensamento passa duas vezes.</span>
+            </p>
+
+            <div class="cta enter" style="--in: 680ms">
+              <button class="btn" id="cta" type="button" aria-label="Ready?">
+                <span class="btn__face">
+                  <span class="btn__led" id="led" aria-hidden="true"></span>
+                  <span class="btn__txt">Ready?</span>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="visual enter enter--fade" id="visual" aria-hidden="true" style="--in: 200ms">
+          <canvas id="brain"></canvas>
+        </div>
+      </main>
+
+      <footer class="foot enter enter--fade" style="--in: 1100ms">
+        <a href="https://instagram.com/z.foras" target="_blank" rel="noopener">Desenvolvido por z.foras</a>
+        <span aria-hidden="true">·</span>
+        <a href="./privacidade/">Privacidade</a>
+      </footer>
+    </div>
+
+    <div class="dl" id="dl" hidden>
+      <div class="dl__backdrop" data-close></div>
+      <div class="dl__win" role="dialog" aria-modal="true" aria-labelledby="dl-title">
+        <div class="dl__bar">
+          <span class="dl__name">MIND.EXE</span>
+          <span class="dl__ctrls">
+            <span class="dl__ctrl" aria-hidden="true">
+              <svg viewBox="0 0 7 7" shape-rendering="crispEdges"><path d="M1 5h5v1H1z" /></svg>
+            </span>
+            <span class="dl__ctrl" aria-hidden="true">
+              <svg viewBox="0 0 7 7" shape-rendering="crispEdges"><path d="M1 1h5v5H1zM2 2v3h3V2z" fill-rule="evenodd" /></svg>
+            </span>
+            <button class="dl__ctrl dl__x" type="button" data-close aria-label="Fechar">
+              <svg viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true">
+                <path d="M1 1h1v1H1zM2 2h1v1H2zM3 3h1v1H3zM4 4h1v1H4zM5 5h1v1H5zM5 1h1v1H5zM4 2h1v1H4zM2 4h1v1H2zM1 5h1v1H1z" />
+              </svg>
+            </button>
+          </span>
+        </div>
+        <div class="dl__body">
+          <p class="dl__title" id="dl-title"><span id="dl-word">Downloading</span><span class="dl__dots" aria-hidden="true"></span></p>
+          <div class="dl__row">
+            <div
+              class="dl__meter"
+              id="dl-meter"
+              role="progressbar"
+              aria-label="Progresso do download"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0"
+            ></div>
+            <span class="dl__pct" id="dl-pct" aria-hidden="true">0%</span>
+          </div>
+          <p class="dl__note" id="dl-note" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
